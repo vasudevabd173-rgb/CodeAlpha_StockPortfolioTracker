@@ -1,0 +1,19 @@
+STOCK PORTFOLIO SUMMARY
+=======================
+
+Stock: AAPL
+Price: 180
+Quantity: 2
+Investment: 360
+
+Stock: AMZN
+Price: 190
+Quantity: 4
+Investment: 760
+
+Stock: MSFT
+Price: 420
+Quantity: 1
+Investment: 420
+
+TOTAL INVESTMENT: 1540
